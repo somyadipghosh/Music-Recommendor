@@ -557,10 +557,10 @@ music_recommendation/
 Contributions are always welcome! Here's how you can help:
 
 ### 🐛 Report Bugs
-Found a bug? [Open an issue](https://github.com/yourusername/music-recommendation/issues)
+Found a bug? [Open an issue](https://github.com/somyadipghosh/music-recommendation/issues)
 
 ### 💡 Suggest Features
-Have ideas? [Start a discussion](https://github.com/yourusername/music-recommendation/discussions)
+Have ideas? [Start a discussion](https://github.com/somyadipghosh/music-recommendation/discussions)
 
 ### 🔧 Submit Pull Requests
 
@@ -581,7 +581,7 @@ Help make this README even better!
 
 <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
 
-### **Your Name Here**
+### **Somyadip Ghosh**
 
 *Passionate about AI, Machine Learning, and Music* 🎵
 
@@ -725,7 +725,7 @@ This project was inspired by:
 
 ## 🌟 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/music-recommendation&type=Date)](https://star-history.com/#yourusername/music-recommendation&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=somyadipghosh/music-recommendation&type=Date)](https://star-history.com/#yourusername/music-recommendation&Date)
 
 </div>
 
@@ -735,11 +735,11 @@ This project was inspired by:
 
 ## 📊 Project Statistics
 
-![GitHub repo size](https://img.shields.io/github/repo-size/yourusername/music-recommendation?style=for-the-badge)
-![GitHub code size](https://img.shields.io/github/languages/code-size/yourusername/music-recommendation?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/yourusername/music-recommendation?style=for-the-badge)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/music-recommendation?style=for-the-badge)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/music-recommendation?style=for-the-badge)
+![GitHub repo size](https://img.shields.io/github/repo-size/somyadipghosh/music-recommendation?style=for-the-badge)
+![GitHub code size](https://img.shields.io/github/languages/code-size/somyadipghosh/music-recommendation?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/somyadipghosh/music-recommendation?style=for-the-badge)
+![GitHub issues](https://img.shields.io/github/issues/somyadipghosh/music-recommendation?style=for-the-badge)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/somyadipghosh/music-recommendation?style=for-the-badge)
 
 </div>
 
@@ -776,3 +776,4 @@ This project was inspired by:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&fontSize=20" width="100%">
 
 </div>
+
